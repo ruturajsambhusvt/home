@@ -239,3 +239,25 @@ footer a { color: var(--ink2); }
   .nav, .theme, .filters, .acts button, .bib .copy { display: none !important; }
   section.block { break-inside: avoid-page; }
 }
+
+/* news */
+.news { list-style: none; margin: 0; padding: 0; max-width: 860px; }
+.news li { display: grid; grid-template-columns: 6.75rem minmax(0, 1fr); gap: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
+.news li:last-child { border-bottom: 0; }
+.news.short li.later { display: none; }
+.news i { font-family: var(--serif); font-size: 1.04em; }
+.morebtn {
+  margin-top: 1rem; font: 500 .86rem/1 var(--sans); color: var(--accent); background: none;
+  border: 1px solid var(--line2); border-radius: 999px; padding: .5rem .9rem; cursor: pointer;
+}
+.morebtn:hover { border-color: var(--ink3); color: var(--accent-hover); }
+@media (max-width: 760px) { .news li { grid-template-columns: minmax(0, 1fr); gap: .1rem; } }
+
+/* service */
+.venues { list-style: none; margin: 0; padding: 0; }
+.venues li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
+.venues li:last-child { border-bottom: 0; }
+.venues abbr { text-decoration: none; font: 400 .72rem/1 var(--mono); letter-spacing: .06em; color: var(--ink2); background: var(--chip); border-radius: 3px; padding: .2rem .38rem; margin-left: .4rem; white-space: nowrap; vertical-align: .1em; }
+.venues .count { font: 600 1.05rem/1 var(--serif); color: var(--ink); font-variant-numeric: tabular-nums; flex: none; }
+.venues .count::after { content: " reviews"; font: 400 .78rem/1 var(--sans); color: var(--ink3); }
+.venues .count.one::after { content: " review"; }

@@ -17,7 +17,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=1">
+<link rel="stylesheet" href="assets/style.css?v=3">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 <script type="application/ld+json">
 {
@@ -45,10 +45,12 @@
   <div class="wrap">
     <a class="brand" href="#top">Ruturaj S. Sambhus</a>
     <nav class="links" aria-label="Sections">
+      <a href="#news">News</a>
       <a href="#research">Research</a>
       <a href="#publications">Publications</a>
       <a href="#teaching">Teaching</a>
       <a href="#background">Background</a>
+      <a href="#service">Service</a>
       <a href="#earlier">Earlier work</a>
       <!-- CV: put the PDF at docs/cv.pdf, then delete "hidden" here and in the contact list -->
       <a href="cv.pdf" hidden>CV</a>
@@ -105,6 +107,24 @@
     </figure>
   </section>
 </div>
+
+<section class="block" id="news">
+  <div class="wrap">
+    <div class="head"><h2>News</h2></div>
+    <ol class="news">
+      <li><span class="when">Nov 2026</span><span>Our paper on <a href="https://ruturajsambhusvt.github.io/RAL_ADMM_DNMPC/">ADMM-based distributed NMPC for cooperative transportation</a> is published in <i>IEEE Robotics and Automation Letters</i>.</span></li>
+      <li><span class="when">Oct 2026</span><span>The ADMM-based distributed NMPC paper is accepted to <i>IEEE Robotics and Automation Letters</i>.</span></li>
+      <li><span class="when">Oct 2026</span><span>Released the <a href="https://github.com/HDSRL/Locomanipulation_NMPC_Go2_Kinova">open-source code</a> for loco-manipulation NMPC on the Go2 with a Kinova arm.</span></li>
+      <li><span class="when">Apr 2026</span><span>Preprint on <a href="https://ruturajsambhusvt.github.io/CDC_Payload_NMPC/">safety-critical centralized NMPC for two-robot payload transportation</a> is on arXiv.</span></li>
+      <li><span class="when">Mar 2026</span><span>Co-authored preprint on <a href="https://arxiv.org/abs/2603.19170">ADMM-based distributed MPC with control barrier functions</a> for multi-robot quadrupedal locomotion.</span></li>
+      <li class="later"><span class="when">Feb 2026</span><span>Our <a href="https://ruturajsambhusvt.github.io/RAL_locomanip/">loco-manipulation NMPC paper</a> is published online in <i>IEEE Robotics and Automation Letters</i>.</span></li>
+      <li class="later"><span class="when">Sep 2025</span><span>Preprint on <a href="https://ruturajsambhusvt.github.io/Teleop_ANMPC/">teleoperator-aware adaptive NMPC for shared autonomy</a> is on arXiv.</span></li>
+      <li class="later"><span class="when">Jul 2025</span><span>Preprint on loco-manipulation of quadrupeds with non-negligible arm dynamics is on arXiv.</span></li>
+      <li class="later"><span class="when">2023</span><span>Papers on real-world deep reinforcement learning for series elastic actuators at <i>IROS 2023</i> and <i>IMECE 2023</i>.</span></li>
+    </ol>
+    <button type="button" class="morebtn" aria-expanded="false">Show older news</button>
+  </div>
+</section>
 
 <section class="block" id="research">
   <div class="wrap">
@@ -375,6 +395,32 @@
   </div>
 </section>
 
+<section class="block" id="service">
+  <div class="wrap">
+    <div class="head"><h2>Service</h2></div>
+    <p class="lede">Reviewer for 11 papers across leading robotics and control venues.</p>
+    <div class="twocol">
+      <div>
+        <p class="label">Journals</p>
+        <ul class="venues">
+          <li><span>IEEE Transactions on Robotics <abbr>T-RO</abbr></span><span class="count one">1</span></li>
+          <li><span>IEEE Robotics and Automation Letters <abbr>RA-L</abbr></span><span class="count">4</span></li>
+          <li><span>IEEE/ASME Transactions on Mechatronics <abbr>T-Mech</abbr></span><span class="count one">1</span></li>
+          <li><span>IEEE Transactions on Industrial Electronics <abbr>TIE</abbr></span><span class="count one">1</span></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label">Conferences</p>
+        <ul class="venues">
+          <li><span>Robotics: Science and Systems <abbr>RSS</abbr></span><span class="count">2</span></li>
+          <li><span>IEEE International Conference on Robotics and Automation <abbr>ICRA</abbr></span><span class="count one">1</span></li>
+          <li><span>American Control Conference <abbr>ACC</abbr></span><span class="count one">1</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="block" id="earlier">
   <div class="wrap">
     <div class="head"><h2>Earlier work</h2></div>
@@ -418,6 +464,6 @@
   </div>
 </footer>
 
-<script src="assets/main.js?v=1"></script>
+<script src="assets/main.js?v=2"></script>
 </body>
 </html>

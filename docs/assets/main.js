@@ -95,3 +95,16 @@
     targets.forEach(function (t) { if (t) seen.observe(t); });
   }
 })();
+
+// News: show the latest items, older ones on request.
+(function () {
+  var list = document.querySelector(".news"), btn = document.querySelector(".morebtn");
+  if (!list || !btn) return;
+  if (!list.querySelector(".later")) { btn.hidden = true; return; }
+  list.classList.add("short");
+  btn.addEventListener("click", function () {
+    var open = list.classList.toggle("short") === false;
+    btn.setAttribute("aria-expanded", String(open));
+    btn.textContent = open ? "Show fewer" : "Show older news";
+  });
+})();

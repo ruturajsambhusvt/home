@@ -68,7 +68,7 @@
 
   // Research clips play only while on screen, and not at all with reduced motion.
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var clips = document.querySelectorAll(".thread video");
+  var clips = document.querySelectorAll(".thread video, .feature video");
   if ("IntersectionObserver" in window && !still) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
@@ -108,3 +108,15 @@
     btn.textContent = open ? "Show fewer" : "Show older news";
   });
 })();
+
+// YouTube: load the player only when the visitor clicks.
+document.querySelectorAll(".yt").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + btn.dataset.yt + "?autoplay=1&rel=0";
+    f.title = btn.getAttribute("aria-label") || "YouTube video";
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    btn.replaceWith(f);
+  });
+});
